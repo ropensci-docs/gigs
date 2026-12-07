@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "c3d891fe6fdc64844cb3a36931d68def0e71ceb2",
+    "author": "Simon Parker <65285181+awadafuk@users.noreply.github.com>",
+    "time": "2026-12-07T14:38:38Z",
+    "files": 1,
+    "merge": true,
+    "message": "Merge branch 'main' of https://github.com/ropensci/gigs\n"
+  },
+  "repo": "https://github.com/ropensci/gigs",
+  "pkg": "gigs",
+  "time": "2026-12-07T15:39:28Z"
+}
