@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "3f0d403084c1804e59bb24c25245b1c9a807d7af",
+    "author": "Simon Parker <65285181+simpar1471@users.noreply.github.com>",
+    "time": "2026-12-24T23:22:32Z",
+    "files": 3,
+    "merge": true,
+    "message": "Merge pull request #45 from LeonidasZhak/fix/who-bfa-two-year-boundary\n\nfix: handle WHO BMI-for-age at two years"
+  },
+  "repo": "https://github.com/ropensci/gigs",
+  "pkg": "gigs",
+  "time": "2026-12-24T23:43:33Z"
+}
